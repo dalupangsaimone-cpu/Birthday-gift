@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nailong Birthday Card</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Comic Sans MS', cursive;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffd6e7,#ffe9a8,#fff4d6);
+}
+
+/* Background */
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.nailong{
+    position:absolute;
+    width:90px;
+    pointer-events:none;
+    animation:float linear infinite;
+    opacity:0.9;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(120vh) rotate(0deg) scale(0.8);
+    }
+    50%{
+        transform:translateY(50vh) rotate(180deg) scale(1);
+    }
+    100%{
+        transform:translateY(-130vh) rotate(360deg) scale(0.8);
+    }
+}
+
+/* Birthday Card */
+.card{
+    width:380px;
+    padding:35px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(12px);
+    border:2px solid rgba(255,255,255,0.4);
+    box-shadow:0 10px 35px rgba(0,0,0,0.2);
+    text-align:center;
+    animation:pop 1s ease;
+}
+
+@keyframes pop{
+    from{
+        opacity:0;
+        transform:scale(0.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+.card img{
+    width:120px;
+    margin-bottom:15px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+h1{
+    color:#ff4f88;
+    margin-bottom:18px;
+    font-size:2.2rem;
+}
+
+.message{
+    color:#444;
+    font-size:1rem;
+    line-height:1.8;
+}
+
+.hearts{
+    margin-top:20px;
+    font-size:2rem;
+    animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+.footer{
+    margin-top:18px;
+    color:#666;
+    font-size:0.95rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Animated Nailong Background -->
+<div class="background">
+    <img class="nailong" src="YOUR_NAILONG_IMAGE.png"
+         style="left:5%; animation-duration:14s; width:80px;">
+
+    <img class="nailong" src="YOUR_NAILONG_IMAGE.png"
+         style="left:25%; animation-duration:10s; width:100px;">
+
+    <img class="nailong" src="YOUR_NAILONG_IMAGE.png"
+         style="left:45%; animation-duration:16s; width:90px;">
+
+    <img class="nailong" src="YOUR_NAILONG_IMAGE.png"
+         style="left:65%; animation-duration:12s; width:110px;">
+
+    <img class="nailong" src="YOUR_NAILONG_IMAGE.png"
+         style="left:85%; animation-duration:15s; width:85px;">
+</div>
+
+<!-- Birthday Card -->
+<div class="card">
+
+    <!-- Main Nailong -->
+    <img src="YOUR_NAILONG_IMAGE.png" alt="Nailong">
+
+    <h1>🎂 Happy Birthday! 🎉</h1>
+
+    <div class="message">
+        Dear Bestie 💛<br><br>
+
+        May your birthday be filled with endless laughter,
+        sweet memories, happiness, and magical moments!
+        Just like Nailong, stay adorable, cheerful,
+        and full of sunshine every single day 🌟<br><br>
+
+        Wishing you love, success, cake, and all the joy
+        in the world today and always 💖
+    </div>
+
+    <div class="hearts">💛🦖💛</div>
+
+    <div class="footer">
+        Made specially for you ✨
+    </div>
+
+</div>
+
+</body>
+</html>
